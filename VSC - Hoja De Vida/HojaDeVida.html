@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+
+    <title>CV Andres Felipe Hidalgo</title>
+
+    <style>
+        .name{
+            /*Ancho*/
+            width: 100%;
+            /*Largo*/
+            height: 300px;
+            /*Fondo*/
+            background-color: #d8d78f;
+            /*Color Diagonal*/
+            transform: skewY(-5deg);
+        }
+
+        body{
+            /*Insercion De Margenes*/
+            margin: 0;
+            /*Espacio Interno*/
+            padding: 0;
+            /*Color Pantalla*/
+            background-color: #d8bd8a;
+        }
+        .name .content{
+            width: 50%;
+            height: 50%;
+            /*Marcador Posicion*/
+            position: absolute;
+            /*Direccion Posicion*/
+            left: 25%;
+        }
+        .name .content .p-1{
+            color: black;
+            font-family: 'Open Sans', serif;
+            font-weight: bold;
+            /*Tamaño Letra*/
+            font-size: 45px;
+            transform: skewY(5deg);
+        }
+        .name .content .p-2{
+            color: black;
+            font-family: "Open Sans", serif;
+            /*Tamaño Letra*/
+            font-size: 25px;
+            transform: skewY(5deg);
+        }
+        .info{
+            /*Ancho*/
+            width: 100%;
+            /*Largo*/
+            height: 300px;
+            /*Fondo*/
+            background-color: #d8d78f;
+            /*Espacio*/
+            margin: 5% auto;
+            /*Asigancion Margenes*/
+            padding: 20px;
+        }
+        .info .tituloseccion{
+            color: black;
+            font-family: 'Gill Sans', sans-serif;
+            font-size: xx-large;
+            text-align: center;
+            font-weight: bolder;
+            border-bottom: 2px grey;
+        }
+        .info .titulonombre{
+            color: black;
+            font-family: 'Gill Sans', sans-serif;
+            font-weight: bolder;
+            font-size: large;
+            display: inline;
+        }
+        .info .infonombre{
+            color: black;
+            font-family: 'Gill Sans', sans-serif;
+            font-weight: normal;
+            font-size: large;
+            display: inline;
+        }
+    </style>
+    
+</head>
+<body>
+    <!--Creacion Division-->
+    <!--Creacion Clase Perfil Laboral En Division-->
+    <div class="name">
+        <div class="content">
+            <p>Andres Felipe Hidalgo Garcia</p>
+            <p>20 Años, Profesional Desarollo Web</p>
+            <!--Creacion Clases De Parrafos-->
+            <p class="p-1">Andres Felipe Hidalgo Garcia</p>
+            <p class="p-2">20 Años, Profesional Desarollo Web</p>
+        </div>
+    </div>
+    <div class="info">
+        <p class="tituloseccion">Informacion Personal</p>
+        <p class="titulonombre">Nombres y Apellidos:</p>
+        <p class="infonombre">Andres Felipe Hidalgo Garcia</p>
+        <p class="titulonombre">Telefono:</p>
+        <p class="infonombre">+57 3016640232</p>
+        <p class="titulonombre">Email:</p>
+        <p class="infonombre">andres.hidalgo.garcia@pi.edu.co</p>
+    </div>
+</body>
+</html>
